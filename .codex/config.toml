@@ -1,0 +1,6 @@
+# Main Codex agent for this repo. Subagents: .codex/agents/swipe-worker.toml
+model = "gpt-6.3-astra"
+
+[agents]
+default_subagent_model = "gpt-6.2-sol"
+default_subagent_reasoning_effort = "medium"
